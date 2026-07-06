@@ -5,7 +5,7 @@ html {
   @include mat.theme(
     (
       color: (
-        primary: mat.$azure-palette,
+        primary: mat.$red-palette,
         tertiary: mat.$blue-palette,
       ),
       typography: Roboto,
@@ -17,28 +17,28 @@ html {
 :root {
   color-scheme: light;
 
-  --app-color-brand-950: #0c1210;
-  --app-color-brand-900: #134e4a;
-  --app-color-brand-800: #115e59;
-  --app-color-accent-500: #5eead4;
-  --app-color-accent-400: #99f6e4;
-  --app-color-accent-100: #ccfbf1;
+  --app-color-brand-950: #080b0f;
+  --app-color-brand-900: #111820;
+  --app-color-brand-800: #1b2530;
+  --app-color-accent-500: #e31b23;
+  --app-color-accent-400: #ff3b3f;
+  --app-color-accent-100: #ffe1e1;
 
-  --app-surface-page: #f8fafc;
+  --app-surface-page: #f7f4f2;
   --app-surface-primary: #ffffff;
-  --app-surface-secondary: #f1f5f9;
-  --app-surface-hero: linear-gradient(135deg, var(--app-color-brand-950), var(--app-color-brand-900));
-  --app-surface-code: #0b1020;
+  --app-surface-secondary: #eee9e5;
+  --app-surface-hero: radial-gradient(circle at 88% 18%, rgba(227, 27, 35, 0.36), transparent 32%), linear-gradient(135deg, var(--app-color-brand-950), var(--app-color-brand-900) 58%, #2a090b);
+  --app-surface-code: #080b0f;
 
-  --app-text-primary: #1f2937;
-  --app-text-secondary: #4b5563;
-  --app-text-muted: #6b7280;
-  --app-text-inverse: #f8fafc;
-  --app-text-accent: #0f766e;
+  --app-text-primary: #16191d;
+  --app-text-secondary: #4e5661;
+  --app-text-muted: #717983;
+  --app-text-inverse: #fff7f2;
+  --app-text-accent: #c1121f;
 
-  --app-border-subtle: #e5e7eb;
-  --app-border-strong: #d1d5db;
-  --app-border-accent: rgba(15, 118, 110, 0.14);
+  --app-border-subtle: #e2d9d3;
+  --app-border-strong: #cfc4bd;
+  --app-border-accent: rgba(227, 27, 35, 0.22);
 
   --app-state-success-bg: #ecfdf5;
   --app-state-success-text: #0f766e;
@@ -50,9 +50,9 @@ html {
   --app-state-error-text: #b91c1c;
   --app-state-error-border: #fecaca;
 
-  --app-shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
-  --app-shadow-md: 0 8px 24px rgba(12, 18, 16, 0.4);
-  --app-shadow-accent: 0 10px 24px rgba(15, 118, 110, 0.08);
+  --app-shadow-sm: 0 2px 10px rgba(8, 11, 15, 0.08);
+  --app-shadow-md: 0 16px 38px rgba(8, 11, 15, 0.42);
+  --app-shadow-accent: 0 14px 30px rgba(227, 27, 35, 0.12);
 
   --app-radius-sm: 8px;
   --app-radius-md: 12px;
@@ -70,23 +70,23 @@ html {
 
   --app-page-max-width: 1100px;
 
-  --mat-sys-primary: var(--app-text-accent);
+  --mat-sys-primary: var(--app-color-accent-500);
   --mat-sys-on-primary: var(--app-text-inverse);
   --mat-sys-primary-container: var(--app-color-accent-100);
   --mat-sys-on-primary-container: var(--app-color-brand-950);
   --mat-sys-secondary: var(--app-color-brand-900);
   --mat-sys-on-secondary: var(--app-text-inverse);
-  --mat-sys-secondary-container: #dff7f2;
+  --mat-sys-secondary-container: #e8ded8;
   --mat-sys-on-secondary-container: var(--app-color-brand-950);
-  --mat-sys-tertiary: #0f766e;
+  --mat-sys-tertiary: var(--app-color-brand-800);
   --mat-sys-on-tertiary: var(--app-text-inverse);
-  --mat-sys-tertiary-container: #ccfbf1;
+  --mat-sys-tertiary-container: #dde3ea;
   --mat-sys-on-tertiary-container: var(--app-color-brand-950);
   --mat-sys-surface: var(--app-surface-page);
   --mat-sys-surface-container-low: #ffffff;
-  --mat-sys-surface-container: #f8fafc;
-  --mat-sys-surface-container-high: #f1f5f9;
-  --mat-sys-surface-container-highest: #e5e7eb;
+  --mat-sys-surface-container: #f7f4f2;
+  --mat-sys-surface-container-high: #eee9e5;
+  --mat-sys-surface-container-highest: #e2d9d3;
   --mat-sys-on-surface: var(--app-text-primary);
   --mat-sys-on-surface-variant: var(--app-text-secondary);
   --mat-sys-outline: var(--app-border-strong);
@@ -203,7 +203,7 @@ pre {
   gap: var(--app-space-2);
   font-weight: 600;
   text-decoration: none;
-  color: var(--app-color-brand-950);
+  color: var(--app-text-inverse);
   background: var(--app-color-accent-500);
   border: 1px solid transparent;
   border-radius: 10px;
@@ -213,7 +213,7 @@ pre {
 
 .app-button-link:hover {
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(12, 18, 16, 0.3);
+  box-shadow: 0 8px 20px rgba(227, 27, 35, 0.28);
 }
 
 .app-button-link.app-button-link-secondary {
@@ -229,9 +229,9 @@ pre {
   padding: 0.3rem 0.65rem;
   font-size: 0.78rem;
   font-weight: 700;
-  color: var(--app-state-success-text);
-  background: var(--app-state-success-bg);
-  border: 1px solid var(--app-state-success-border);
+  color: var(--app-text-accent);
+  background: var(--app-color-accent-100);
+  border: 1px solid rgba(227, 27, 35, 0.24);
 }
 
 .mat-mdc-card {
@@ -247,9 +247,9 @@ pre {
 }
 
 .mat-toolbar.top-nav {
-  background: rgba(248, 250, 252, 0.92);
+  background: rgba(247, 244, 242, 0.92);
   color: var(--app-text-primary);
-  border-bottom: 1px solid rgba(229, 231, 235, 0.9);
+  border-bottom: 1px solid rgba(207, 196, 189, 0.82);
   backdrop-filter: blur(14px);
 }
 

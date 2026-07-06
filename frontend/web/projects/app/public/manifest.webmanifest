@@ -3,13 +3,13 @@
   "short_name": "Seed",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#0f6cbd",
+  "background_color": "#f7f4f2",
+  "theme_color": "#111820",
   "icons": [
     {
-      "src": "logo.svg?v=1.0",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "paratoolz-logo-big-black.png?v=1.0",
+      "sizes": "1254x1254",
+      "type": "image/png",
       "purpose": "any"
     }
   ]

@@ -58,7 +58,7 @@ h1 {
   gap: 0.5rem;
   font-weight: 600;
   text-decoration: none;
-  color: var(--app-color-brand-950);
+  color: var(--app-text-inverse);
   background: var(--app-color-accent-500);
   border: 1px solid transparent;
   border-radius: 10px;
@@ -68,7 +68,7 @@ h1 {
 
 .action:hover {
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(12, 18, 16, 0.3);
+  box-shadow: 0 8px 20px rgba(227, 27, 35, 0.28);
 }
 
 .action:focus-visible {
